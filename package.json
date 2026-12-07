@@ -1,0 +1,19 @@
+{
+  "name": "azm-preview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AzM private preview with server-side access-code auth",
+  "main": "server.js",
+  "scripts": {
+    "start": "node init && node server.js",
+    "dev": "node init && node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cookie-session": "^2.1.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
